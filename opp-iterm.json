@@ -69,9 +69,9 @@
             "base: compression resistance" : 1
           },
           "layout advanced configuration dictionary value" : {
+            "algorithm" : 0,
             "remove empty components" : false,
-            "auto-rainbow style" : 0,
-            "algorithm" : 0
+            "auto-rainbow style" : 0
           }
         }
       }
@@ -252,7 +252,7 @@
     "Green Component" : 0.75294119119644165
   },
   "Transparency" : 0,
-  "Initial Text" : "\/opt\/homebrew\/bin\/tmux",
+  "Initial Text" : "",
   "Background Color" : {
     "Red Component" : 0.05346169788390398,
     "Color Space" : "sRGB",
